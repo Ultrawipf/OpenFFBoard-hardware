@@ -29,4 +29,4 @@ Mode | R33 | R34 | R35
 CS HIGH w. tristate | ✅ | ❌ | ✅
 CS LOW w. tristate | ❌ | ✅ | ✅
 CS HIGH wo. tristate | ✅ | ❌ | ❌
-CS HIGH wo. tristate | ❌ | ✅ | ❌
+CS LOW wo. tristate | ❌ | ✅ | ❌
